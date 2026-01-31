@@ -65,7 +65,7 @@ The SQLite database (`expenses.db`) will be created automatically on first run i
 ├── /app
 │   ├── /api
 │   │   ├── /expenses
-│   │   ���   └── route.ts           # POST/GET expenses endpoints
+│   │   |   └── route.ts           # POST/GET expenses endpoints
 │   │   └── /categories
 │   │       └── route.ts           # GET categories endpoint
 │   ├── layout.tsx                 # Root layout with error boundary
